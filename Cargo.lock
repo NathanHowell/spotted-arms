@@ -854,17 +854,14 @@ version = "0.31.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "bca64f170aac89c18178847ef1157ccd7ac210fb992c43fbaad9a9a0ecf3a4b3"
 dependencies = [
+ "futures",
  "gcloud-sdk",
  "opentelemetry",
  "opentelemetry-otlp",
  "opentelemetry_sdk",
  "rsb_derive",
  "serde",
- "serde_json",
- "time",
  "tracing",
- "tracing-opentelemetry",
- "tracing-subscriber",
 ]
 
 [[package]]
@@ -2010,15 +2007,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "opentelemetry-gcloud-trace"
-version = "0.31.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1c4fddab96e2b33a09d745c73be3e996185d4e0f61afad72396af40ceb94e536"
-dependencies = [
- "gcloud-observability",
-]
-
-[[package]]
 name = "opentelemetry-otlp"
 version = "0.33.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2934,11 +2922,11 @@ dependencies = [
  "clap",
  "fnv",
  "futures-util",
+ "gcloud-observability",
  "google-cloud-compute-v1",
  "http",
  "octocrab",
  "opentelemetry",
- "opentelemetry-gcloud-trace",
  "opentelemetry_sdk",
  "pid1",
  "reqwest",

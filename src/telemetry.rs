@@ -1,8 +1,8 @@
 use axum::http::Request;
+use gcloud_observability::trace_api::GcpCloudTraceExporterBuilder;
 use opentelemetry::global;
 use opentelemetry::propagation::TextMapPropagator;
 use opentelemetry::trace::TracerProvider;
-use opentelemetry_gcloud_trace::GcpCloudTraceExporterBuilder;
 use opentelemetry_sdk::Resource;
 use opentelemetry_sdk::propagation::TraceContextPropagator;
 use opentelemetry_sdk::trace::TracerProviderBuilder;
